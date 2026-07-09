@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Player</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= Sidebar ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-headphones"></i>
+            <h2>Nova Player</h2>
+        </div>
+
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search Music..." id="search">
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li class="active">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-heart"></i>
+                    Favorites
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-clock"></i>
+                    Recently Played
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-music"></i>
+                    Playlist
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-gear"></i>
+                    Settings
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </aside>
+
+    <!-- ================= Main ================= -->
+
+    <main class="main-player">
+
+        <div class="album-card">
+
+            <img
+                src="assets/images/default.jpg"
+                id="cover"
+                alt="Album Cover">
+
+            <h2 id="title">Song Name</h2>
+
+            <h4 id="artist">Artist Name</h4>
+
+        </div>
+
+        <div class="progress-section">
+
+            <span id="current-time">0:00</span>
+
+            <input
+                type="range"
+                id="progress"
+                value="0"
+                min="0"
+                max="100">
+
+            <span id="duration">0:00</span>
+
+        </div>
+
+        <div class="controls">
+
+            <!-- <button id="shuffle">
+                <i class="fa-solid fa-shuffle"></i>
+            </button> -->
+
+            <button id="prev">
+                <i class="fa-solid fa-backward-step"></i>
+            </button>
+
+            <button id="play">
+                <i class="fa-solid fa-play"></i>
+            </button>
+
+            <button id="next">
+                <i class="fa-solid fa-forward-step"></i>
+            </button>
+
+            <button id="repeat">
+                <i class="fa-solid fa-repeat"></i>
+            </button>
+
+        </div>
+
+        <div class="player-options">
+
+            <button id="favorite" title="Favorite">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <button id="shuffle" title="Shuffle">
+                <i class="fa-solid fa-shuffle"></i>
+            </button>
+
+            <button id="repeat" title="Repeat">
+                <i class="fa-solid fa-repeat"></i>
+            </button>
+
+            <div class="volume-control">
+
+                <button id="mute-btn">
+                    <i id="volume-icon" class="fa-solid fa-volume-high"></i>
+                </button>
+
+                <input
+                    type="range"
+                    id="volume"
+                    min="0"
+                    max="100"
+                    value="80">
+
+            </div>
+
+            <select id="speed">
+                <option value="0.5">0.5×</option>
+                <option value="1" selected>1×</option>
+                <option value="1.25">1.25×</option>
+                <option value="1.5">1.5×</option>
+                <option value="2">2×</option>
+            </select>
+
+        </div>
+
+    </main>
+
+    <!-- ================= Playlist ================= -->
+
+    <aside class="playlist">
+
+        <div class="playlist-header">
+
+            <h2>Playlist</h2>
+
+        </div>
+
+        <div id="playlist-container">
+
+            <!-- Songs will come from JavaScript -->
+
+        </div>
+
+    </aside>
+
+</div>
+
+<!-- ================= Bottom Player ================= -->
+
+
+<audio id="audio"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
